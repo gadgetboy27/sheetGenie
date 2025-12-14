@@ -1,0 +1,5 @@
+{
+  "name": "SheetGenie",
+  "description": "Transform messy product lists into clean, formatted spreadsheets ready for Google Drive using Gemini AI.",
+  "requestFramePermissions": []
+}
